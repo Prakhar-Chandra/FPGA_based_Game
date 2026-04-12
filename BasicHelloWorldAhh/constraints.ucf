@@ -1,0 +1,5 @@
+NET "led" LOC = "P1" | IOSTANDARD = LVCMOS33; #Controls RGB LED
+NET "clk" LOC = "P95" | IOSTANDARD = LVCMOS33;
+NET "led2" LOC = "P6" | IOSTANDARD = LVCMOS33; #Controls RGB LED
+#NET "led" LOC = "P15" | IOSTANDARD = LVCMOS33; Turned out to be TL1 on board
+#NET "led2" LOC = "P8" | IOSTANDARD = LVCMOS33; Turned out to be TL7 on board
