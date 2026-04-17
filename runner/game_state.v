@@ -15,11 +15,10 @@
 //
 // Revision: 
 // Revision 0.01 - File Created
+// Revision 0.02 - Extra timescale removed
 // Additional Comments: 
 //
 //////////////////////////////////////////////////////////////////////////////////
-`timescale 1ns/1ps
-
 module game_state(
     input clk,
     input reset,
