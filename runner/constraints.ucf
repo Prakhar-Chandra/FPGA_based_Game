@@ -1,0 +1,50 @@
+# =========================
+# CLOCK INPUT
+# =========================
+NET "clk" LOC = "P95" | IOSTANDARD = LVCMOS33;
+
+# =========================
+# RESET (assign if available)
+# =========================
+#NET "reset" LOC = "P105" | IOSTANDARD = LVCMOS33;
+
+# =========================
+# START SWITCH
+# =========================
+NET "start_switch" LOC = "P23" | IOSTANDARD = LVCMOS33;
+
+# =========================
+# BUTTON INPUTS
+# =========================
+NET "btn_down" LOC = "P39" | IOSTANDARD = LVCMOS33 | PULLUP;
+NET "btn_up" LOC = "P101" | IOSTANDARD = LVCMOS33 | PULLUP;
+
+# =========================
+# LCD INTERFACE
+# =========================
+# LCD Control Signals
+NET "lcd_rs" LOC = P140 | IOSTANDARD = LVCMOS33;
+NET "lcd_e"  LOC = P139 | IOSTANDARD = LVCMOS33;
+
+# LCD Data Bus (8-bit)
+NET "data[0]" LOC = P138 | IOSTANDARD = LVCMOS33;
+NET "data[1]" LOC = P137 | IOSTANDARD = LVCMOS33;
+NET "data[2]" LOC = P134 | IOSTANDARD = LVCMOS33;
+NET "data[3]" LOC = P133 | IOSTANDARD = LVCMOS33;
+NET "data[4]" LOC = P132 | IOSTANDARD = LVCMOS33;
+NET "data[5]" LOC = P131 | IOSTANDARD = LVCMOS33;
+NET "data[6]" LOC = P127 | IOSTANDARD = LVCMOS33;
+NET "data[7]" LOC = P126 | IOSTANDARD = LVCMOS33;
+
+# ===========
+# RGB LED
+# ===========
+NET "led_g" LOC = "P1" | IOSTANDARD = LVCMOS33; #actually green
+NET "led_r" LOC = "P2" | IOSTANDARD = LVCMOS33;	#far apart wala?
+NET "led_b" LOC = "P7" | IOSTANDARD = LVCMOS33; #actually blue
+
+#Extra testing LEDs
+NET "led1" LOC = "P15" | IOSTANDARD = LVCMOS33; #Turned out to be TL1 on board
+#NET "led7" LOC = "P10" | IOSTANDARD = LVCMOS33; #Turned out to be TL7 on board
+
+#NET "buzzer" LOC = "P94" | IOSTANDARD = LVCMOS33; #Buzzer! We'll do it later.
