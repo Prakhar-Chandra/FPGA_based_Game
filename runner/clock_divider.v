@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: 	IISERB
-// Engineer: 	Anay Singh
+// Engineer: 	Prakhar Chandra
 // 
 // Create Date:    22:27:28 04/14/2026 
 // Design Name: 
