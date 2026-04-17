@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: 
-// Engineer: Divyam Sood
+// Engineer: Prakhar Chandra
 // 
 // Create Date:    22:52:12 04/14/2026 
 // Design Name: 
